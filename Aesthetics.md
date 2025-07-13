@@ -1,10 +1,20 @@
 # Aesthetics
 
-The world is colorful, light-hearted, and cartoon-like. Think *Super Mario 3D World*, *A Hat in Time*, or *Crash Bandicoot*.
+**Get Me Out** looks and sounds like a Saturday morning cartoon.
 
-- Characters: Silly, expressive, not realistic
-- Levels: Bright forests, fiery caves, sky worlds
-- Sounds: Jump “boings”, power-up sparkles, and calm or dramatic music depending on the level
-- Visuals: Bouncy animations, glowing power-ups, simple UI
+### Visual Style:
+- Colorful and bright, like *Super Mario 3D World* or *A Hat in Time*
+- Characters are bold, bouncy, and a bit silly (in a good way!)
+- Levels have strong themes: lush forests, lava caves, icy cliffs
 
-The whole look is designed to make players smile.
+### Animation & FX:
+- Player and enemies have fun, snappy animations
+- Pickups sparkle and spin
+- Screen shakes gently when traps hit
+
+### Sound and Music:
+- Background music fits the mood of each level (calm forest, fast lava run, etc.)
+- Jump and hit sounds are playful
+- Ambient sounds (wind, fire, frogs croaking) make the world feel alive
+
+We want the game to feel happy, exciting, and full of energy from the moment you press “Start.”
