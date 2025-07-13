@@ -1,17 +1,25 @@
 # Tech
 
-- **Engine:** Unity
-- **Code:** C# (movement, traps, UI)
-- **Art Tools:** Blender, free Unity asset packs
-- **Sound Tools:** Audacity, freesound.org
-- **Platform:** PC (Windows/Mac)
-- **Version Control:** GitHub
-- **Project Tracking:** Trello (Scrum board)
+### Engine and Tools:
+- **Unity** (main game engine)
+- **C#** for coding
+- **Blender** for simple 3D models and animations
+- **Audacity / freesound.org** for sound and music
 
-Team roles:
-- Programmer
-- Designer
-- Artist
-- Sound/UI
+### Platform:
+- PC (Windows and Mac)
+- Game is lightweight — can run on low-end laptops
 
-The game is small and lightweight, made to run on low-end devices.
+### Team Workflow:
+- **Trello** for task tracking (Scrum board)
+- **GitHub** for version control
+- Team of 4: Programmer, Designer, Artist, Sound/UI
+
+### Features We Built:
+- Basic player controller (run, jump, dash)
+- Trap system
+- Health bar UI
+- Power-up pickups
+- Level select and main menu
+
+We kept things simple and small so we could finish this project in 6 months with a student team.
