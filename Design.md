@@ -1,10 +1,16 @@
 # Design
 
-*Get Me Out* is a fun and fast-paced 3D platformer for players aged 10+. You play as a brave little hero trying to escape tricky, trap-filled worlds.
+**Get Me Out** is all about giving players that “just one more try!” feeling.
 
-The core loop is:
-**Run → Jump → Avoid Traps → Use Powers → Reach Exit**
+### Game Loop:
+**Run → Jump → Dodge Traps → Use Powers → Reach the Exit**
 
-There’s no deep story — just pure, polished gameplay focused on movement, reaction, and fun. New levels add new challenges, and players unlock cool powers like Dash, Shield, and Double Jump.
+Players control a brave little hero trying to escape from danger-filled levels. Each level is a short adventure with its own layout and theme.
 
-The design goal is to keep things simple, exciting, and rewarding.
+### Key Design Ideas:
+- **Easy to Learn, Fun to Master**: Basic controls (run, jump, use power), but levels get trickier.
+- **Unlock Powers Slowly**: The game starts simple. Later, players get dash, shield, and double jump.
+- **Quick Restarts**: When you fail, the game gets you back in fast. No loading screens or waiting.
+- **Level Variety**: Each world looks and feels different. Forests, caves, lava zones, etc.
+
+We designed this game to feel great whether you play for 5 minutes or 2 hours.
