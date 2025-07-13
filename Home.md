@@ -6,7 +6,7 @@ This is the official wiki for **Get Me Out**, a fun, fast-paced 3D adventure gam
 - [🎮 Design Page](./Design)
 - [🎨 Aesthetics Page](./Aesthetics)
 - [🧰 Gameplay & Tech Page](./Gameplay-Tech)
-- [🧪 Playtesting Page](./Playtesting)
+
 
 ---
 
